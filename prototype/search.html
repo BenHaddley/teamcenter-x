@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search - Teamcenter X (Active Workspace)</title>
+  <link rel="stylesheet" href="css/awc.css">
+</head>
+<body data-page="search">
+  <div class="main">
+    <h1 class="page-title">Search</h1>
+    <p class="page-sub">Find items, documents, datasets and tasks. Click a row to open it.</p>
+
+    <div class="search-layout">
+      <div class="facets">
+        <div class="card">
+          <div class="card-head">Refine</div>
+          <div class="card-body" id="facet-box"></div>
+        </div>
+      </div>
+      <div class="results">
+        <div class="card">
+          <div class="card-head">
+            <input id="q-input" type="text" placeholder="Filter results..." style="flex:1;font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:6px">
+            <span class="count" id="result-count"></span>
+          </div>
+          <div class="card-body flush">
+            <table class="grid">
+              <thead><tr><th>ID</th><th>Name</th><th>Type</th><th>Status</th><th>Rev</th><th>Owner</th></tr></thead>
+              <tbody id="results-tbody"></tbody>
+            </table>
+          </div>
+          <div class="pager">
+            <button class="btn ghost" disabled>&lsaquo; Prev</button>
+            <span>Page 1 of 1</span>
+            <button class="btn ghost" disabled>Next &rsaquo;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/header.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+¢ © e & u o
+B Teamcenter x [ localhost3000/#/showlanding X @ CTX-TOP? X |+ - X
+< C @ localhost:3000/#/showLandingPage b~ ¢ 2 ® :
+<details class="sw-section aw-panelSection flex-shrink align-self-stretch afx-content-background aw-card-panel aw-base-scrollPanel flex-auto" caption o iR [0 FElements Console Sources Network > GB @ i X
+="Recent" data-locator="titlekey-undefined" open=""> | D @ tpv ®  Filter Default levels ¥ | No Issues )
+<summary role="button" tabindex="-1" class="sw-column sw-panel-summary notCollapsible"> . . . . .
+. " . . N " > javascript:(()=>{document.write('<pre style="font-size:16px;white-
+<div class="sw-row sw-sectionTitleContainer"> Space:pre-wrap;word-break:break-all">" +document . querySelectorAll( details’)
+<div class="sw-column sw-sectionTitle" title="Recent">Recent</div> [@].outerHTML.replace(/>
+<div class="sw-column flex-auto align-right sw-panel-bar"> </8,">\n<").replace(/&/g, '&amp; ') .replace(/</g, '&1t; *)+'</pre>*) 1) ()
+<div class="aw-toolbar-layout aw-layout-workareaCommandbar aw-toolbar-horizontal"> <
+<div class="aw-commandBars aw-commandBar-horizontal"> >
+<div class="aw-commandBars">
+</div>
+<div class="aw-command-bar aw-use-commandOverflow aw-commands-commandBarHorizontal aw-second-barHorizontal " anchor="aw_layoutCard,aw_landingPagelayo
+utCard,aw_landingPageRecent" data-locator="command-bar-aw_layoutCard,aw_landingPagelayoutCard,aw_landingPageRecent">
+<div class="aw-commands-wrapper aw-no-overflow">
+<div class="aw-command ">
+<button type="button" button-id="AwFullScreenEnter" command-id="AwFullScreenEnter" data-command-id="AwFullScreenEnter" class="aw-commands-commandIconBu
+tton aw-commands-command aw-commandId-AwFullScreenEnter aw-commands-commandWrapperHorizontal never-show-command-title aw-commands-label-side" aria-disa
+bled="false" aria-label="Full Screen" aria-haspopup="false" tabindex="0" is-custom-overflow="false">
+<div class="aw-commandIcon">
+<span iconid="cmdFullScreen" class="aw-icon aw-commands-svg" icon-id="cmdFullScreen">
+<svg xmlns="http://www.w3.0rg/2000/svg" xml:space="preserve" viewBox="0 @ 24 24">
+<path fill="#464646" d="M1 7HOVOh7v1H1zM24 7h-1V1h-6VOh7zM24 24h-7v-1h6v-6h1zM7 24HOv-7h1v6h6z" class="aw-theme-iconOutline">
+</path>
+</svg>
+</span>
+</div>
+<div class="aw-commands-showIconlLabel aw-commands-commandIconButtonText">Full Screen</div>
+</button>
+</div>
+<div class="aw-command ">
+<button type="button" button-id="Awp@LayoutCardViewSwitcher" command-id="Awp@LayoutCardViewSwitcher" data-command-id="Awp@LayoutCardViewSwitcher" data-
+group-open="false" class="aw-commands-commandIconButton aw-commands-command aw-commandId-Awp@LayoutCardViewSwitcher aw-commands-commandWrapperHorizonta
+1 aw-commands-label-side" aria-disabled="false" aria-label="Auto" aria-haspopup="true" tabindex="@" is-custom-overflow="false">
+<div class="aw-commandIcon aw-widgets-groupCommand">
+<span iconid="cmdAutoViewMode" class="aw-icon aw-commands-svg" icon-id="cmdAutoViewMode">
+<svg xmlns="http://www.w3.0rg/2000/svg" viewBox="0 © 16 16">
+<path fill="#464646" d="M12 15a3 3 © © 1-2.23-1H11v-1H8v3hlv-1.361A4 4 © © © 12 16c2.206 © 4-1.794 4-4h-1c@ 1.654-1.346 3-3 3M15 8v1.366A4 4 0 0 © 12 8
+€-2.206 0-4 1.794-4 4h1c@-1.654 1.346-3 3-3 .861 © 1.658.376 2.22 1H13v1h3V8zM@ 4h5VOHOzm1-3h3v2H1zM6 1h5v1H6zM6 6h5v1H6zMO 9h5VS5HOzm1-3h3v2H1z" class
+="aw-theme-iconOutline">
+</path>
+</sva> v  Console Alassistance o x
+- £ 213
+# o o5 XX 9 50T o O

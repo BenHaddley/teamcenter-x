@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a2a5e"/>
+      <stop offset="1" stop-color="#14142e"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="#3a3a6e" stroke-width="1.2">
+    <path d="M120 40 760 680"/>
+    <path d="M200 40 760 600"/>
+    <path d="M40 40 760 760"/>
+    <path d="M120 760 760 120"/>
+    <path d="M200 760 760 200"/>
+    <path d="M40 760 760 40"/>
+    <path d="M360 40 40 360"/>
+    <path d="M440 40 40 440"/>
+    <path d="M360 760 760 360"/>
+    <path d="M440 760 760 440"/>
+  </g>
+  <g fill="none" stroke="#23235c" stroke-width="2">
+    <circle cx="400" cy="400" r="280"/>
+    <circle cx="400" cy="400" r="190"/>
+    <circle cx="400" cy="400" r="100"/>
+  </g>
+</svg>

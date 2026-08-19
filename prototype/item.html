@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Item - Teamcenter X (Active Workspace)</title>
+  <link rel="stylesheet" href="css/awc.css">
+</head>
+<body data-page="item">
+  <div class="main">
+    <div class="crumbs">
+      <a href="index.html">Home</a><span class="sep">/</span>
+      <a href="search.html">Search</a><span class="sep">/</span>
+      <span>BOM-0001234</span>
+    </div>
+
+    <div class="commandbar">
+      <div class="title">BOM-0001234 <small>Drivetrain Assembly &middot; Item Revision</small></div>
+      <span class="chip ok" id="item-status">Released</span>
+      <span class="spacer"></span>
+      <button class="btn" id="btn-open">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3h6v6"/><path d="M4 20L20 4"/></svg>
+        Open
+      </button>
+      <button class="btn primary" id="btn-checkout">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 11V5h14v6"/><path d="M12 6v10"/><path d="M8.5 12.5L12 16l3.5-3.5"/></svg>
+        Check Out
+      </button>
+      <button class="btn primary" id="btn-checkin" style="display:none">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 11V5h14v6"/><path d="M12 16V6"/><path d="M8.5 11.5L12 8l3.5 3.5"/></svg>
+        Check In
+      </button>
+      <button class="btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.7 5.6 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 2.9 1.2-6.2L3 9.4l6.3-.8z"/></svg>
+        Follow
+      </button>
+      <button class="btn ghost">More &hellip;</button>
+    </div>
+
+    <div class="tabbar">
+      <div class="tab active" data-tab="props">Properties</div>
+      <div class="tab" data-tab="structure">Structure (BOM)</div>
+      <div class="tab" data-tab="datasets">Datasets <span class="muted">(3)</span></div>
+      <div class="tab" data-tab="workflow">Workflow</div>
+      <div class="tab" data-tab="attachments">Attachments</div>
+    </div>
+
+    <div class="tab-panel active" data-tab-panel="props">
+      <div class="card">
+        <div class="card-head">Properties</div>
+        <div class="card-body">
+          <dl class="prop"><dt>ID</dt><dd>BOM-0001234</dd></dl>
+          <dl class="prop"><dt>Object Name</dt><dd><input type="text" value="Drivetrain Assembly"></dd></dl>
+          <dl class="prop"><dt>Type</dt><dd>Item Revision</dd></dl>
+          <dl class="prop"><dt>Revision</dt><dd><select><option>C</option><option>B</option><option>A</option></select></dd></dl>
+          <dl class="prop"><dt>Status</dt><dd id="item-status-prop">Released</dd></dl>
+          <dl class="prop"><dt>Owner</dt><dd id="owner-val">S. Chen</dd></dl>
+          <dl class="prop"><dt>Project</dt><dd>Mid-Size Truck Platform</dd></dl>
+          <dl class="prop"><dt>Last Modified</dt><dd>2026-08-18 14:32</dd></dl>
+        </div>
+      </div>
+      <div class="card mt">
+        <div class="card-head">Related</div>
+        <div class="card-body flush">
+          <table class="grid">
+            <thead><tr><th>Relation</th><th>ID</th><th>Name</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Change Notice</td><td>ECO-0042</td><td>Change gear ratio - diff case</td><td><span class="chip warn">Pending Approval</span></td></tr>
+              <tr><td>Workflow</td><td>WF-0091</td><td>Release Drivetrain Assembly rev C</td><td><span class="chip blue">In Progress</span></td></tr>
+              <tr><td>Master Form</td><td>BOM-0001233</td><td>Drivetrain Assembly (Item)</td><td><span class="chip ok">Released</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-tab-panel="structure">
+      <div class="item-layout">
+        <div class="col">
+          <div class="card">
+            <div class="card-head">Bill of Materials</div>
+            <div class="card-body">
+              <ul class="tree">
+                <li class="node-open">
+                  <span class="toggler">&#9662;</span><span class="row"><span class="folder">&#128193;</span> Drivetrain Assembly (BOM-0001234)</span>
+                  <ul>
+                    <li class="node-closed">
+                      <span class="toggler">&#9656;</span><span class="row"><span class="folder">&#128193;</span> Differential Unit (BOM-0001300)</span>
+                      <ul>
+                        <li><span class="row">&bull; Differential Case (DAT-0031122)</span></li>
+                        <li><span class="row">&bull; Pinion Gear (ITEM-0001102)</span></li>
+                        <li><span class="row">&bull; Ring Gear (ITEM-0001103)</span></li>
+                      </ul>
+                    </li>
+                    <li class="node-closed">
+                      <span class="toggler">&#9656;</span><span class="row"><span class="folder">&#128193;</span> Gearbox (BOM-0001400)</span>
+                      <ul>
+                        <li><span class="row">&bull; Housing (ITEM-0055771)</span></li>
+                        <li><span class="row">&bull; Shaft - Input (ITEM-0001101)</span></li>
+                      </ul>
+                    </li>
+                    <li><span class="row">&bull; Torque Specification (DOC-0005789)</span></li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col narrow">
+          <div class="card">
+            <div class="card-head">Structure Details</div>
+            <div class="card-body">
+              <div class="viewer">
+                <div class="v-label"><div class="v-icon">&#128444;</div>3D viewer placeholder<br><span class="muted">JT model: Drivetrain.asm (354 MB)</span></div>
+              </div>
+              <dl class="prop mt"><dt>Quantity</dt><dd>1</dd></dl>
+              <dl class="prop"><dt>Unit</dt><dd>each</dd></dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-tab-panel="datasets">
+      <div class="card">
+        <div class="card-head">Datasets <span class="count">3</span></div>
+        <div class="card-body flush">
+          <table class="grid">
+            <thead><tr><th>Name</th><th>Type</th><th>Size</th><th>Modified</th><th></th></tr></thead>
+            <tbody>
+              <tr><td>Drivetrain.asm</td><td>JT</td><td>354 MB</td><td>2026-08-18</td><td><button class="btn ghost">Open</button></td></tr>
+              <tr><td>Drivetrain.stp</td><td>STEP</td><td>112 MB</td><td>2026-08-15</td><td><button class="btn ghost">Open</button></td></tr>
+              <tr><td>Drawings.zip</td><td>ZIP</td><td>48 MB</td><td>2026-08-12</td><td><button class="btn ghost">Open</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-tab-panel="workflow">
+      <div class="card">
+        <div class="card-head">Workflow <span class="count">Release Drivetrain Assembly rev C</span></div>
+        <div class="card-body">
+          <p class="muted">In progress &middot; current step: <b>Engineering Approval</b> (assigned to M. Okafor)</p>
+          <table class="grid mt">
+            <thead><tr><th>Step</th><th>Role</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Engineering Approval</td><td>M. Okafor</td><td><span class="chip blue">Active</span></td></tr>
+              <tr><td>Release</td><td>Release Manager</td><td><span class="chip">Waiting</span></td></tr>
+              <tr><td>Completed</td><td>A. Petrova</td><td><span class="chip ok">Done</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-tab-panel="attachments">
+      <div class="card">
+        <div class="card-head">Attachments <span class="count">2</span></div>
+        <div class="card-body flush">
+          <table class="grid">
+            <thead><tr><th>File</th><th>Type</th><th>Owner</th></tr></thead>
+            <tbody>
+              <tr><td>release_notes.pdf</td><td>PDF</td><td>J. Haddley</td></tr>
+              <tr><td>photo_assembly.jpg</td><td>JPG</td><td>S. Chen</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/header.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

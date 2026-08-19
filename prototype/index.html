@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home - Teamcenter X (Active Workspace)</title>
+  <link rel="stylesheet" href="css/awc.css">
+</head>
+<body data-page="index">
+  <div class="main">
+    <h1 class="page-title">Welcome, J. Haddley</h1>
+    <p class="page-sub">Here is your workspace for today. What would you like to do?</p>
+
+    <div class="grid-cards">
+      <div class="action-card" onclick="location.href='search.html'">
+        <div class="ac-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+        </div>
+        <h3>Search</h3>
+        <p>Find items, documents, datasets and tasks across the teamcenter.</p>
+      </div>
+      <div class="action-card" onclick="location.href='inbox.html'">
+        <div class="ac-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12l3-7h12l3 7v8H3z"/><path d="M3 12h5l2 3h4l2-3h5"/></svg>
+        </div>
+        <h3>My Inbox <span class="chip warn">3</span></h3>
+        <p>Workflow tasks waiting for your approval or review.</p>
+      </div>
+      <div class="action-card" onclick="location.href='item.html?item=BOM-0001234'">
+        <div class="ac-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+        </div>
+        <h3>Recently Opened</h3>
+        <p>Continue where you left off: BOM-0001234 Drivetrain Assembly.</p>
+      </div>
+      <div class="action-card" onclick="location.href='search.html?q=ECO'">
+        <div class="ac-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.7 5.6 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 2.9 1.2-6.2L3 9.4l6.3-.8z"/></svg>
+        </div>
+        <h3>My Bookmarks</h3>
+        <p>Saved searches and pinned items you follow.</p>
+      </div>
+      <div class="action-card" onclick="location.href='search.html'">
+        <div class="ac-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h16"/><path d="M6 16l4-10 3 7 2-4 3 7"/></svg>
+        </div>
+        <h3>Create</h3>
+        <p>New item, document, change notice or dataset.</p>
+      </div>
+      <div class="action-card" onclick="location.href='inbox.html'">
+        <div class="ac-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12l3-7h12l3 7v8H3z"/><path d="M3 12h5l2 3h4l2-3h5"/></svg>
+        </div>
+        <h3>My Tasks</h3>
+        <p>Assigned workflow steps you must complete.</p>
+      </div>
+    </div>
+
+    <div class="card mt">
+      <div class="card-head">Recent Items <span class="count">6</span><span class="spacer"></span><a href="search.html">View all</a></div>
+      <div class="card-body flush">
+        <table class="grid">
+          <thead><tr><th>ID</th><th>Name</th><th>Type</th><th>Status</th><th>Rev</th><th>Modified by</th></tr></thead>
+          <tbody>
+            <tr style="cursor:pointer" onclick="location.href='item.html?item=BOM-0001234'"><td>BOM-0001234</td><td>Drivetrain Assembly</td><td>Item Revision</td><td><span class="chip ok">Released</span></td><td>C</td><td>S. Chen</td></tr>
+            <tr style="cursor:pointer" onclick="location.href='item.html?item=DOC-0005789'"><td>DOC-0005789</td><td>Torque Specification</td><td>Document</td><td><span class="chip ok">Released</span></td><td>B</td><td>J. Haddley</td></tr>
+            <tr style="cursor:pointer" onclick="location.href='item.html?item=DAT-0031122'"><td>DAT-0031122</td><td>Differential Case - STEP</td><td>Dataset</td><td><span class="chip blue">Checked Out</span></td><td>C</td><td>J. Haddley</td></tr>
+            <tr style="cursor:pointer" onclick="location.href='item.html?item=ECO-0042'"><td>ECO-0042</td><td>Change gear ratio - diff case</td><td>Change Notice</td><td><span class="chip warn">Pending Approval</span></td><td>1</td><td>M. Okafor</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/header.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+¢ © e & u o
+B Teamcenter x [ localhost3000/#/showlanding X @ CTX-TOP? X |+ - X
+< (¢} ® localhost:3000/#/showLandingPage b+ d R ® :
+</path> -
+</svg>
+</span>
+<div class="aw-widgets-groupCommandStack"> l
+<span iconid="miscDownArrow_uxRefresh" class="aw-icon" icon-id="miscDownArrow_uxRefresh">
+<svg xmlns="http://www.w3.0rg/2000/svg" xml:space="preserve" viewBox="0 © 12 12">
+<path fill="#464646" d="m2 4 4 4 4-4z" class="aw-theme-iconOutline">
+</path>
+</svg>
+</span>
+</div>
+</div>
+<div class="aw-commands-showIconlLabel aw-commands-commandIconButtonText">Auto</div>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</summary>
+<div class="sw-section sw-section-content sw-column ">
+<div class="aw-base-scrollPanel sw-adaptivelist-wrap">
+<ul role="listbox" tabindex="0" class="aw-widgets-celllistWidget sw-column flex-shrink "> <1i role="option" aria-selected="false" draggable="true" class="sw-aria-border aw-widgets-celllistItem aw-widgets-cellTop" t
+abindex="-1">
+<div class="sw-row aw-widgets-celllistItemContainer aw-widgets-droptable " draggable="true">
+<div class="aw-default-cell sw-row">
+<div class="sw-cell-image">
+<img class="aw-base-icon aw-type-icon" src="assets/image/typeSecurityProjectCollection48.svg" alt="Project Data">
+</div>
+<div class="sw-column justify-center">
+<div class="aw-widgets-celllListCellTitleBlock">
+<div class="aw-base-normal">
+<span title="Project Data" class="aw-widgets-celllistCellTitle" celltitleid="CellTitle" displayval="Project Data">Project Data</span>
+</div>
+<label title="" class="sw-cell-valName" displayval="">
+</label>
+</div>
+<div class="sw-defaultCell-properties™> v
+> 2

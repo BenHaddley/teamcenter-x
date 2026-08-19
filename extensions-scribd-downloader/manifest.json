@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Scribd PDF Downloader",
+  "version": "1.0.0",
+  "description": "Adds a 'Download PDF' button to Scribd document pages. Reconstructs the document as a PDF from Scribd's public page images.",
+  "permissions": ["offscreen", "downloads"],
+  "host_permissions": [
+    "https://screenshots.scribd.com/*",
+    "https://*.scribd.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.scribd.com/document/*",
+        "https://*.scribd.com/doc/*",
+        "https://*.scribd.com/presentation/*",
+        "https://*.scribd.com/book/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
