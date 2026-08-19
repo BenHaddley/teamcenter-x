@@ -9,14 +9,17 @@ This is not affiliated with or endorsed by Siemens. It's a study project.
 
 1. [Getting Started](01-getting-started.md) — project goals, scope, how to use this wiki
 2. [Teamcenter Concepts](02-teamcenter-concepts.md) — glossary of core PLM/Teamcenter domain concepts
-3. [Architecture](03-architecture.md) — system design of the recreation (fill in as decisions are made)
+3. [Architecture](03-architecture.md) — current application, data, security and storage design
 4. [Roadmap](04-roadmap.md) — what's being built, in what order
 5. [Decisions](decisions/) — architecture decision records (ADRs)
 6. [Glossary](06-glossary.md) — quick-reference term lookup (short definitions, links back to Concepts)
 7. [Sources](07-sources.md) — reference material used to research this project
 8. [Scribd Downloader](08-scribd-downloader.md) — how Scribd serves documents + the extension built to save one as PDF
 9. [UI Reference Images](09-ui-reference-images.md) — 40 screenshots of the real Active Workspace UI
-10. [UI Prototype](10-ui-prototype.md) — the static Active Workspace rebuild (look & feel + workflows)
+10. [Application UI](10-ui-prototype.md) — functional Active Workspace-style screens and legacy visual prototype
+11. [3D Model Reference Catalog](11-3d-model-reference-catalog.md) — external model candidates and proposed PLM import mapping
+12. [Current Capabilities](12-current-capabilities.md) — what is persistent today and what remains simulated
+13. [API Reference](13-api-reference.md) — authenticated item, BOM and dataset endpoints
 
 ## How this wiki is organized
 

@@ -2,3 +2,5 @@ node_modules/
 *.db-shm
 *.db-wal
 .DS_Store
+data/vault/
+docs/Teamcenter Admin  PDF  Proprietary Software  Data Set.pdf

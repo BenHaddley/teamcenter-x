@@ -1,0 +1,23 @@
+.viewer { display: block; }
+.model-canvas { position: absolute; inset: 0; }
+.model-canvas canvas { display: block; width: 100%; height: 100%; }
+.model-toolbar { position: absolute; z-index: 3; top: 10px; left: 10px; display: flex; gap: 6px; }
+.model-toolbar button { padding: 7px 10px; border: 1px solid #93a5ad; background: #fffd; }
+.model-toolbar button[aria-pressed="true"] { background: var(--teal); color: #fff; }
+.model-status { position: absolute; z-index: 3; left: 12px; bottom: 12px; max-width: 70%; padding: 6px 9px; background: #ffffffe8; color: var(--muted); border-radius: 2px; }
+.model-status.loading { color: var(--teal); }
+.model-status.error { color: #a22; background: #fff1f1; }
+.model-status.ready { color: #276b50; }
+.revision-picker { display:flex; align-items:center; gap:6px; font-size:12px; color:var(--muted); }
+.revision-picker select { min-width:120px; background:#fff; }
+.model-status button { margin-left:8px; }
+.revision-model-indicator { padding:4px 7px; border-radius:10px; background:#dceff1; color:#12616a; font-weight:700; white-space:nowrap; }
+.model-status.empty-model { left:50%; top:50%; bottom:auto; width:min(390px,calc(100% - 48px)); max-width:none; padding:20px 24px; text-align:center; transform:translate(-50%,-50%); border:1px solid #c8d5da; box-shadow:0 7px 22px #41545c24; }
+.model-status.empty-model b,.model-status.empty-model span { display:block; }
+.model-status.empty-model b { margin-bottom:7px; color:var(--text); font-size:16px; }
+.model-status.empty-model span { line-height:1.45; }
+.model-status.empty-model button { display:block; margin:15px auto 0; padding:9px 15px; }
+.model-metadata { position: absolute; z-index: 3; right: 10px; bottom: 10px; width: min(330px,45%); display: grid; grid-template-columns: 76px 1fr; margin: 0; padding: 9px 12px; background: #fffffff0; border: 1px solid var(--line); font-size: 11px; }
+.model-metadata dt, .model-metadata dd { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin: 0; padding: 3px; }
+.model-metadata dt { color: var(--muted); }
+@media (max-width: 700px) { .model-metadata { width: calc(100% - 20px); max-height: 90px; overflow: auto; } .model-status { max-width: calc(100% - 24px); } }

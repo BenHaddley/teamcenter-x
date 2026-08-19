@@ -1,0 +1,31 @@
+.requirements-panel{grid-template-columns:1fr 360px!important}
+.requirement-row{width:100%;border:0;border-bottom:1px solid var(--line);background:#fff;padding:12px 16px;display:grid;grid-template-columns:100px 1fr 80px;gap:10px;text-align:left;align-items:center}
+.requirement-row:hover,.requirement-row.selected{background:#eaf5f6}
+.requirement-row b{display:block}
+.requirement-row small{color:var(--muted);display:block;margin-top:3px}
+.requirement-row.is-child{padding-left:36px}
+.req-details{padding:18px;overflow-y:auto;max-height:calc(100vh - 260px)}
+.req-details h3{margin-top:0}
+.req-details label{display:grid;gap:6px;margin:12px 0;font-weight:600}
+.req-details input,.req-details select,.req-details textarea{padding:8px;border:1px solid #aebbc2}
+.req-details textarea{min-height:80px}
+.req-section{margin-top:20px;border-top:1px solid var(--line);padding-top:14px}
+.req-section h4{display:flex;align-items:center;justify-content:space-between;margin:0 0 8px}
+.req-section h4 button{padding:4px 9px;border:1px solid var(--teal);color:var(--teal);background:#fff;font-size:12px}
+.req-link-row,.req-verify-row{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #edf1f2;font-size:13px}
+.req-link-row div,.req-verify-row div{flex:1}
+.req-link-row small,.req-verify-row small{display:block;color:var(--muted)}
+.req-link-row button,.req-verify-row select{padding:4px 8px;border:1px solid #c78e8b;background:#fff;color:#a12622;font-size:12px}
+.req-verify-row select{color:var(--ink);border-color:#aebbc2}
+.badge{display:inline-block;padding:2px 7px;font-size:10px;font-weight:700;border-radius:2px;background:#edf2f4;color:var(--muted)}
+.badge.passed{background:#dff3e9;color:#20744f}
+.badge.failed{background:#fbe1df;color:#a12622}
+#baseline-dialog{width:min(760px,calc(100vw - 30px))}
+#baseline-list{margin:14px 0;display:grid;gap:8px}
+.baseline-row{display:flex;align-items:center;gap:10px;border:1px solid var(--line);padding:10px;cursor:pointer}
+.baseline-row:hover{background:#eaf5f6}
+.compare-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.compare-col{border:1px solid var(--line);padding:10px;min-height:60px}
+.compare-col h5{margin:0 0 8px;font-size:12px;text-transform:uppercase;color:var(--muted)}
+.compare-col small{display:block;padding:3px 0}
+@media(max-width:1100px){.requirements-panel{grid-template-columns:1fr!important}.req-details{max-height:none}}

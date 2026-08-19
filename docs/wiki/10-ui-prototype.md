@@ -1,4 +1,4 @@
-# UI Prototype — Static Active Workspace Rebuild
+# Application UI and visual prototype
 
 *Date: 2026-08-19. A dependency-free static prototype of the Teamcenter X
 (Active Workspace) web client, rebuilt from the documented UI structure and
@@ -19,7 +19,7 @@ cd prototype && python3 -m http.server 8456
 | --- | --- | --- |
 | Home | `index.html` | Welcome, task cards, recent items table |
 | Search | `search.html` | Faceted search (Type/Status/Owner) + clickable results |
-| Item | `item.html` | Command bar, Check Out/In, tabs, expandable BOM tree, 3D viewer placeholder |
+| Item | `item.html` | Command bar, Check Out/In, tabs, expandable BOM tree, 3D viewer |
 | Inbox | `inbox.html` | Workflow tasks: approve/reject with comments |
 
 ## Files
@@ -42,9 +42,28 @@ cd prototype && python3 -m http.server 8456
 5. Object state semantics: Released (green), In Work/Checked Out (blue),
    Pending Approval (red).
 
-## Relationship to the recreation app
+## Functional application
 
-This prototype is a static mock for look-and-feel and workflow reasoning
+The application served by `npm start` lives in `public/` and is backed by the
+Express and SQLite services in `server/`. Its currently functional screens are:
+
+| Screen | Persistent behavior |
+|---|---|
+| Login | Session creation, verification, logout and legacy password upgrade |
+| Home | Database-backed recent objects, favorites, tasks and discussions |
+| Explorer | Search, type/status filters, pagination, item creation and editing |
+| Product | Item/revision loading, BOM selection and inline editing, revision creation and where-used |
+| Attachments | Dataset upload, versions, previews, downloads and deletion |
+| Inbox | Role-assigned workflow tasks, progress, approval, rejection and rework |
+| Changes | Persistent records, related revisions, BOM impact and review decisions |
+| Schedule | Shared List/Gantt/Board views, persistent date and status editing, milestones, progress, filters and dependencies |
+
+Requirements and Schedule data is stored by the server. Gantt dates and Board
+statuses are editable against the same persistent task records.
+
+## Legacy visual prototype
+
+The separate `prototype/` application is a static mock for look-and-feel and workflow reasoning
 only. The actual recreation (`public/` + `server/`) implements real
 behavior; the prototype's CSS is the visual target for the recreation's
 frontend.

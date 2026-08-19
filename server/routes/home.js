@@ -1,22 +1,8 @@
 import { Router } from 'express';
 import { db } from '../db.js';
+import { requireAuth } from '../auth.js';
 
 export const homeRouter = Router();
-
-function requireAuth(req, res, next) {
-  const token = req.headers.authorization?.replace(/^Bearer\s+/i, '');
-  if (!token) {
-    return res.status(401).json({ error: 'no session' });
-  }
-  const session = db
-    .prepare('SELECT s.user_id, s.expires_at FROM sessions s WHERE s.token = ?')
-    .get(token);
-  if (!session || new Date(session.expires_at) < new Date()) {
-    return res.status(401).json({ error: 'session expired' });
-  }
-  req.userId = session.user_id;
-  next();
-}
 
 homeRouter.use(requireAuth);
 
@@ -39,7 +25,7 @@ homeRouter.get('/', (req, res) => {
   ).all();
 
   const tasks = db.prepare(
-    'SELECT id, name, description, status, owner, due_date FROM tasks ORDER BY id'
+    'SELECT id, name, description, status, owner, due_date FROM tasks WHERE archived_at IS NULL ORDER BY id'
   ).all();
 
   const discussions = db.prepare(
@@ -79,6 +65,6 @@ homeRouter.get('/', (req, res) => {
     favorites,
     tasks,
     discussions,
-    user: db.prepare('SELECT username, display_name FROM users WHERE id = ?').get(req.userId)
+    user: db.prepare('SELECT id, username, display_name, role FROM users WHERE id = ?').get(req.user.id)
   });
 });

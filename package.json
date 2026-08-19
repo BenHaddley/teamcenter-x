@@ -7,12 +7,15 @@
   "main": "server/index.js",
   "scripts": {
     "start": "node server/index.js",
-    "dev": "node --watch server/index.js"
+    "dev": "node --watch server/index.js",
+    "test": "NODE_ENV=test node --test"
   },
   "engines": {
     "node": ">=22.5.0"
   },
   "dependencies": {
-    "express": "^4.19.2"
+    "@gltf-transform/core": "^4.2.1",
+    "express": "^4.19.2",
+    "three": "^0.179.1"
   }
 }

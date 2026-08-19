@@ -50,3 +50,12 @@ in what's actually useful than transcribe the whole manual._
 
 These were harvested into `docs/reference-ui-images/` (40 shots) — see
 [09-ui-reference-images.md](09-ui-reference-images.md).
+
+## Ben Haddley — Thangs 3D model portfolio
+
+- Portfolio: https://thangs.com/designer/Ben%20Haddley
+- Use in this project: candidate Item, Revision, BOM, Dataset and visualization
+  examples.
+- Current status: metadata and source links only. Model binaries must retain
+  applicable license and attribution metadata when imported.
+- Catalog: [3D Model Reference Catalog](11-3d-model-reference-catalog.md).

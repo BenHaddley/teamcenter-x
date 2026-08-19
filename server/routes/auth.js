@@ -1,7 +1,8 @@
 import { Router } from 'express';
-import { randomBytes, timingSafeEqual } from 'node:crypto';
+import { randomBytes } from 'node:crypto';
 import { db } from '../db.js';
-import { hashPassword } from '../password.js';
+import { hashPassword, needsPasswordUpgrade, verifyPassword } from '../password.js';
+import { requireAuth } from '../auth.js';
 
 const SESSION_TTL_HOURS = 1;
 
@@ -28,11 +29,13 @@ authRouter.post('/login', (req, res) => {
     return res.status(401).json({ error: 'Invalid credentials' });
   }
 
-  const given = Buffer.from(hashPassword(password), 'hex');
-  const stored = Buffer.from(user.password, 'hex');
-  if (given.length !== stored.length || !timingSafeEqual(given, stored)) {
+  if (!verifyPassword(password, user.password)) {
     return res.status(401).json({ error: 'Invalid credentials' });
   }
+  if (!user.active) {
+    return res.status(403).json({ error: 'this account has been deactivated' });
+  }
+  if (needsPasswordUpgrade(user.password)) db.prepare('UPDATE users SET password = ? WHERE id = ?').run(hashPassword(password), user.id);
 
   const token = randomBytes(32).toString('hex');
   const expiresAt = new Date(Date.now() + SESSION_TTL_HOURS * 3600_000).toISOString();
@@ -42,11 +45,8 @@ authRouter.post('/login', (req, res) => {
   res.json({ token, user: publicUser(user) });
 });
 
-authRouter.post('/logout', (req, res) => {
-  const token = req.headers.authorization?.replace(/^Bearer\s+/i, '');
-  if (token) {
-    db.prepare('DELETE FROM sessions WHERE token = ?').run(token);
-  }
+authRouter.post('/logout', requireAuth, (req, res) => {
+  db.prepare('DELETE FROM sessions WHERE token = ?').run(req.sessionToken);
   res.json({ ok: true });
 });
 
@@ -67,6 +67,10 @@ authRouter.get('/me', (req, res) => {
   if (!session || new Date(session.expires_at) < new Date()) {
     if (session) db.prepare('DELETE FROM sessions WHERE token = ?').run(token);
     return res.status(401).json({ error: 'session expired' });
+  }
+  if (!session.active) {
+    db.prepare('DELETE FROM sessions WHERE token = ?').run(token);
+    return res.status(403).json({ error: 'this account has been deactivated' });
   }
 
   res.json({ user: publicUser(session) });
